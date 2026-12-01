@@ -74,8 +74,8 @@ export const FloatingNav = ({
             className={cn(
               "flex items-center justify-center",
               "rounded-full",
-              "border border-white/10",
-              "bg-black/80",
+              "border border-slate-300/70 dark:border-white/10",
+              "bg-white/85 dark:bg-black/80",
               "px-2 py-2",
               "shadow-[0_10px_40px_rgba(0,0,0,0.45)]",
               "backdrop-blur-xl"
@@ -90,9 +90,9 @@ export const FloatingNav = ({
                   className={cn(
                     "group relative flex items-center gap-2",
                     "rounded-full px-3 py-2",
-                    "text-sm font-bold text-white",
+                    "text-sm font-bold text-slate-700 dark:text-white",
                     "transition-all duration-300",
-                    "hover:bg-white/10",
+                    "hover:bg-slate-200/70 dark:hover:bg-white/10",
                     "hover:text-cyan-300",
                     "hover:-translate-y-[1px]"
                   )}

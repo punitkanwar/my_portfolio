@@ -468,7 +468,7 @@ export function StarBackground() {
             className="
               absolute
               inset-0
-              bg-[linear-gradient(135deg,#010B18_0%,#01182A_22%,#022A43_45%,#033B5C_68%,#045274_100%)]
+              bg-[linear-gradient(135deg,#dbeafe_0%,#e0f2fe_35%,#f0f9ff_68%,#f8fafc_100%)]
             "
           />
 
@@ -480,7 +480,7 @@ export function StarBackground() {
             className="
               absolute
               inset-0
-              bg-[radial-gradient(ellipse_at_50%_42%,rgba(255,255,255,0.12),transparent_48%)]
+              bg-[radial-gradient(ellipse_at_50%_42%,rgba(255,255,255,0.75),transparent_55%)]
             "
           />
 

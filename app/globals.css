@@ -429,3 +429,43 @@
     @apply font-sans;
   }
 }
+
+html:not(.dark) body,
+html:not(.dark) main {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html:not(.dark) #home > div > div p.text-white,
+html:not(.dark) #home > div > div h2.text-white,
+html:not(.dark) #home > div > div p.text-white\/90 {
+  color: #0f172a;
+}
+
+html:not(.dark) main > section:not(#home) .text-white:not(a):not(button) {
+  color: #0f172a;
+}
+
+html:not(.dark) main > section:not(#home) .text-neutral-300 {
+  color: #334155;
+}
+
+html:not(.dark) main > section:not(#home) .text-neutral-400 {
+  color: #475569;
+}
+
+html:not(.dark) main > section:not(#home) .text-neutral-500 {
+  color: #64748b;
+}
+
+html:not(.dark) main > section:not(#home) [class*="border-white/"] {
+  border-color: rgb(100 116 139 / 24%);
+}
+
+html:not(.dark) main > section:not(#home) [class*="bg-white/"] {
+  background-color: rgb(255 255 255 / 82%);
+}
+
+html:not(.dark) main > section:not(#home) [class*="bg-black"] {
+  background-color: rgb(226 232 240 / 85%);
+}

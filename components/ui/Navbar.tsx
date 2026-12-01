@@ -98,7 +98,7 @@ export default function Navbar() {
       <button
         onClick={() => setDarkMode((prev) => !prev)}
         aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
-        className="fixed right-6 top-5 z-[5001] flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-black/80 text-white shadow-lg backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/10"
+        className="fixed right-6 top-5 z-[5001] flex h-10 w-10 items-center justify-center rounded-full border border-slate-300/80 bg-white/85 text-slate-800 shadow-lg backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-slate-100 dark:border-white/10 dark:bg-black/80 dark:text-white dark:hover:bg-white/10"
       >
         <span
           className="transition-transform duration-500"
