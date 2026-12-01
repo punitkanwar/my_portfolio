@@ -7,11 +7,11 @@ import {
   User,
   Code2,
   BriefcaseBusiness,
-  Award,
   FolderKanban,
   Mail,
   Sun,
   Moon,
+  Workflow,
 } from "lucide-react";
 
 export default function Navbar() {
@@ -44,17 +44,24 @@ export default function Navbar() {
       ),
     },
     {
-      name: "Work",
-      link: "#work",
+      name: "Experience",
+      link: "#experience",
       icon: (
         <BriefcaseBusiness className="h-4 w-4 text-neutral-500 dark:text-white" />
       ),
     },
     {
-      name: "Certification",
-      link: "#certifications",
+      name: "Approach",
+      link: "#approach",
       icon: (
-        <Award className="h-4 w-4 text-neutral-500 dark:text-white" />
+        <Workflow className="h-4 w-4 text-neutral-500 dark:text-white" />
+      ),
+    },
+    {
+      name: "Strengths",
+      link: "#strengths",
+      icon: (
+        <Code2 className="h-4 w-4 text-neutral-500 dark:text-white" />
       ),
     },
     {

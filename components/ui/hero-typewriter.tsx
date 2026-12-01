@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion } from "motion/react";
+import { ResumeDownloadButton } from "./resume-download-button";
 
 const lines = [
   {
@@ -11,10 +12,10 @@ const lines = [
     text: "Punit Kanwar Rathore",
   },
   {
-    text: "Data Analyst | Problem Solver",
+    text: "Senior Full-Stack Software Engineer",
   },
   {
-    text: "Crafting scalable digital experiences with purposeful code.",
+    text: "Building scalable applications, intelligent automation, and integrations that connect business operations.",
   },
 ];
 
@@ -276,10 +277,6 @@ export function HeroTypewriter() {
         </motion.p>
       )}
 
-      {/* ========================================= */}
-      {/* DOWNLOAD CV */}
-      {/* ========================================= */}
-
       {showButton && (
         <motion.div
           initial={{
@@ -297,50 +294,26 @@ export function HeroTypewriter() {
           }}
           className="mt-7"
         >
-          <a
-            href="/Punit-Kanwar-Rathore-CV.pdf"
-            download
-            className="
-              group
-              relative
-              inline-flex
-              overflow-hidden
-              rounded-xl
-              bg-gradient-to-r
-              from-cyan-500
-              to-blue-600
-              px-6
-              py-2.5
-              text-base
-              font-semibold
-              text-white
-              shadow-lg
-              shadow-cyan-500/20
-              transition
-              duration-300
-              hover:-translate-y-1
-              hover:shadow-cyan-500/40
-            "
-          >
-            <span className="relative z-10">
-              Download CV
-            </span>
+          <p className="mx-auto mt-5 max-w-2xl text-sm leading-6 text-neutral-300 sm:text-base">
+            Focused on React, TypeScript, Node.js, HubSpot CRM, n8n automation,
+            Zuper FSM, and API integrations.
+          </p>
 
-            <span
-              className="
-                absolute
-                inset-0
-                -translate-x-full
-                bg-gradient-to-r
-                from-transparent
-                via-white/20
-                to-transparent
-                transition
-                duration-700
-                group-hover:translate-x-full
-              "
-            />
-          </a>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <a
+              href="#projects"
+              className="rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-cyan-500/20 transition duration-300 hover:-translate-y-1 hover:shadow-cyan-500/40"
+            >
+              View Projects
+            </a>
+            <a
+              href="#contact"
+              className="rounded-xl border border-white/15 bg-white/[0.05] px-5 py-2.5 text-sm font-semibold text-white transition duration-300 hover:-translate-y-1 hover:bg-white/10"
+            >
+              Contact Me
+            </a>
+            <ResumeDownloadButton className="rounded-xl border border-white/15 bg-white/[0.05] px-5 py-2.5 text-sm font-semibold text-white transition duration-300 hover:-translate-y-1 hover:bg-white/10" />
+          </div>
         </motion.div>
       )}
     </div>
